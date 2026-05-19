@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ConstraintLayout Atividades</string>
+
+    <string name="lorem_ipsum_long_text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam accumsan porttitor diam nec faucibus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Quisque vel auctor quam.\n\nEtiam dictum rutrum lacus, in interdum odio posuere eu. Aliquam arcu dui, sagittis at ultricies vel, dictum non dolor. Aliquam tincidunt est at enim volutpat, vel aliquet velit rutrum. Aliquam tincidunt est at enim volutpat, vel aliquet velit rutrum. Aliquam tincidunt est at enim volutpat, vel aliquet velit rutrum.\n\nAliquam tincidunt est at enim volutpat, vel aliquet velit rutrum.</string>
+
+    <string name="concurso_text_1">Morbi in ultrices orci, porttitor tempus ex. Etiam ac posuere est, vitae venenatis turpis. Curabitur nibh est, tempus non bibendum non, euismod vel lectus. Etiam vel accumsan ex, sit amet posuere diam. Aliquam posuere pretium tellus eget vestibulum. Nam aliquet et ligula a elementum. Etiam id mi ut ligula accumsan finibus. Praesent id mi tempus, maximus dui in, blandit quam. Etiam at ornare eros, vel consectetur nulla. Nam eget ipsum volutpat metus posuere pretium ac quis ipsum. Donec congue ligula non facilisis vulputate. Duis neque arcu, maximus a elementum porta, gravida dictum arcu.</string>
+
+    <string name="concurso_text_2">Loren ipsum dolor sit amet, consectetur adipiscing elit. Nam interdum a nunc quis condimentum. Fusce interdum ex sed egestas consequat. Nulla hendrerit gravida ultrices. Sed accumsan orci tristique, cursus est sed, porta ligula. Vestibulum sollicitudin dapibus mollis. Donec cursus nisl ut cursus lacinia. Nunc ornare, mauris id faucibus mollis, enim massa varius leo, sed feugiat mi diam sit amet lectus. Donec finibus tellus vestibulum, accumsan dolor fringilla, lacinia mauris. Vivamus ac nisl in nulla ornare egestas.</string>
+</resources>

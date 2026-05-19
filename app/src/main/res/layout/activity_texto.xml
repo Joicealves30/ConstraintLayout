@@ -1,0 +1,82 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvMainTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Melhor Texto"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/tvTextLeft"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/concurso_text_1"
+        android:textSize="14sp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvMainTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tvTextRight"/>
+
+    <TextView
+        android:id="@+id/tvTextRight"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/concurso_text_2"
+        android:textSize="14sp"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvMainTitle"
+        app:layout_constraintStart_toEndOf="@id/tvTextLeft"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/textBarrier"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="tvTextLeft,tvTextRight"/>
+
+    <Button
+        android:id="@+id/btnEsquerda"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="ESQUERDA"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/textBarrier"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnEmpate"
+        app:layout_constraintHorizontal_chainStyle="spread"/>
+
+    <Button
+        android:id="@+id/btnEmpate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="EMPATE"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/textBarrier"
+        app:layout_constraintStart_toEndOf="@id/btnEsquerda"
+        app:layout_constraintEnd_toStartOf="@id/btnDireita"/>
+
+    <Button
+        android:id="@+id/btnDireita"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="DIREITA"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/textBarrier"
+        app:layout_constraintStart_toEndOf="@id/btnEmpate"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
